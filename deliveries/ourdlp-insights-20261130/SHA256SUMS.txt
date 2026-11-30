@@ -1,0 +1,3 @@
+d3e67d165c36ec542664e287fa150d1f4f15348aa236ec3a8ef176ec06bd9076  OurDLP-insights-source.zip
+5e18870e43419301f0fc4d5fb52364bdb79bf35249330acf5de2cbc83e3ce7db  OurDLP-insights-win-x64.zip
+cd964929c7d81d9073aa6dbd3d875522383778d95722093005ae192117673bf7  OurDLP-insights-update.zip
