@@ -1,0 +1,3 @@
+7da211e88c31c31b9ab60ce0b2d6009bdc423c41ac8df9b6c47b9b00631ab354  OurDLP-0.14.2-resources-win-x64.zip
+a6686375e1dddfe56ca069e57d51cd1651bf94a10e358f053e6ab58d8451c3b4  OurDLP-0.14.2-resources-update.zip
+68409976f8fe4a93e39d64e7849aa8e1c35bdcf287cb6d350cab4e17c3b4edf3  OurDLP-0.14.2-resources-source.zip
