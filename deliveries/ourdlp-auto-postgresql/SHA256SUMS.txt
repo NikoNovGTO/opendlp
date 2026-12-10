@@ -1,0 +1,3 @@
+ba9eb97a6e1c0b37aacb8d403813594a14551cffc063dd47847cb50930a4ad4d  OurDLP-0.14.2-auto-postgresql-win-x64.zip
+ae5d8942bced354eb85172ab02310dd6e637abd7aeb158628005c25bdf938111  OurDLP-0.14.2-auto-postgresql-update.zip
+15265aa38b2958288c86d97f06fc4fdbc3e114e066d009a6dc4a928653051dd4  OurDLP-0.14.2-auto-postgresql-source.zip
